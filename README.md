@@ -1,4 +1,4 @@
-**Idiomas:** [Português](README.pt.md)
+[![arckhe-claude-seo — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-claude-seo/)
 
 <!-- Updated: 2026-03-06 -->
 
@@ -59,7 +59,7 @@ claude
 ### Demo:
 [Watch the full demo on YouTube](https://www.youtube.com/watch?v=COMnNlUakQk)
 
-**`/seo audit` â€” full site audit with parallel subagents:**
+**`/seo audit` — full site audit with parallel subagents:**
 
 ![SEO Audit Demo](screenshots/seo-audit-demo.gif)
 
@@ -91,7 +91,7 @@ Build SEO pages at scale from data sources with quality safeguards.
 - Plan URL patterns and template structures for data-driven pages
 - Internal linking automation between generated pages
 - Canonical strategy and index bloat prevention
-- Quality gates: âš ï¸ WARNING at 100+ pages, ðŸ›‘ HARD STOP at 500+ without audit
+- Quality gates: ⚠️ WARNING at 100+ pages, 🛑 HARD STOP at 500+ without audit
 
 ### `/seo competitor-pages [url|generate]`
 **Competitor Comparison Page Generator**
@@ -165,11 +165,11 @@ New for 2026 - optimize for:
 
 ### Video & Live Schema (New)
 Additional schema types for video content, live streaming, and key moments:
-- VideoObject â€” Video page markup with thumbnails, duration, upload date
-- BroadcastEvent â€” LIVE badge support for live streaming content
-- Clip â€” Key moments / chapters within videos
-- SeekToAction â€” Enable seek functionality in video rich results
-- SoftwareSourceCode â€” Open source and code repository pages
+- VideoObject — Video page markup with thumbnails, duration, upload date
+- BroadcastEvent — LIVE badge support for live streaming content
+- Clip — Key moments / chapters within videos
+- SeekToAction — Enable seek functionality in video rich results
+- SoftwareSourceCode — Open source and code repository pages
 
 See `schema/templates.json` for ready-to-use JSON-LD snippets.
 
@@ -194,20 +194,20 @@ curl -fsSL https://raw.githubusercontent.com/AgriciDaniel/arckhe-claude-seo/main
 
 ### MCP Integrations
 
-Integrates with MCP servers for live SEO data â€” including official servers from **Ahrefs** (`@ahrefs/mcp`) and **Semrush**, plus community servers for Google Search Console, PageSpeed Insights, and DataForSEO. See [MCP Integration Guide](docs/MCP-INTEGRATION.md) for setup.
+Integrates with MCP servers for live SEO data — including official servers from **Ahrefs** (`@ahrefs/mcp`) and **Semrush**, plus community servers for Google Search Console, PageSpeed Insights, and DataForSEO. See [MCP Integration Guide](docs/MCP-INTEGRATION.md) for setup.
 
 ## Extensions
 
 Optional add-ons that integrate external data sources via MCP servers.
 
-### DataForSEO (Paid API â€” Not Open Source)
+### DataForSEO (Paid API — Not Open Source)
 
 Live SERP data, keyword research, backlinks, on-page analysis, content analysis, business listings, AI visibility checking, and LLM mention tracking. 22 commands across 9 API modules.
 
-> **Note:** DataForSEO is a commercial company with a pay-as-you-go API. The MCP connector (`dataforseo-mcp-server`) is open source, but the underlying API requires a paid account (minimum $50 top-up, $1 free trial credit for new accounts). Claude SEO works fully without it â€” this extension adds live data capabilities.
+> **Note:** DataForSEO is a commercial company with a pay-as-you-go API. The MCP connector (`dataforseo-mcp-server`) is open source, but the underlying API requires a paid account (minimum $50 top-up, $1 free trial credit for new accounts). Claude SEO works fully without it — this extension adds live data capabilities.
 
 ```bash
-# Install (requires DataForSEO account â€” https://app.dataforseo.com/register)
+# Install (requires DataForSEO account — https://app.dataforseo.com/register)
 ./extensions/dataforseo/install.sh
 ```
 
@@ -233,7 +233,7 @@ Full audit performed on 2026-03-12. See [complete report](docs/AUDIT-REPORT.md).
 | **Code Quality** | Excellent | PEP 8, docstrings, error handling, CLI interfaces |
 | **SEO Knowledge** | Excellent | Current with Dec 2025 core update, INP, E-E-A-T QRG Sept 2025, Schema.org v29.4 |
 | **Documentation** | Excellent | 5 docs, 4 references, complete coverage |
-| **Tests** | Missing | No automated tests yet â€” planned improvement |
+| **Tests** | Missing | No automated tests yet — planned improvement |
 
 **Strengths:** Security-first design, modular architecture, up-to-date SEO standards, cross-platform support, graceful fallbacks.
 
@@ -259,7 +259,3 @@ Contributions welcome! Please read the guidelines in `docs/` before submitting P
 ---
 
 Built for Claude Code by [@AgriciDaniel](https://github.com/AgriciDaniel)
-
----
-
-Projeto adaptado da comunidade ARCKHÉ TDS - ARCKHÉe
