@@ -1,4 +1,4 @@
-[![arckhe-claude-seo — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-claude-seo/)
+[![arckhe-claude-seo — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-claude-seo/guia/index.html)
 
 <!-- Updated: 2026-03-06 -->
 
