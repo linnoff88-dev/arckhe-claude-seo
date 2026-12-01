@@ -1,3 +1,5 @@
+**Idiomas:** [Português](README.pt.md)
+
 <!-- Updated: 2026-03-06 -->
 
 ![Claude SEO](screenshots/cover-image.jpeg)
@@ -16,7 +18,7 @@ Comprehensive SEO analysis skill for Claude Code. Covers technical SEO, on-page 
 ### One-Command Install (Unix/macOS/Linux)
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/AgriciDaniel/claude-seo/main/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/AgriciDaniel/arckhe-claude-seo/main/install.sh | bash
 ```
 
 ### Manual Install
@@ -30,7 +32,7 @@ cd claude-seo
 ### Windows
 
 ```powershell
-irm https://raw.githubusercontent.com/AgriciDaniel/claude-seo/main/install.ps1 | iex
+irm https://raw.githubusercontent.com/AgriciDaniel/arckhe-claude-seo/main/install.ps1 | iex
 ```
 
 ## Quick Start
@@ -187,7 +189,7 @@ See `schema/templates.json` for ready-to-use JSON-LD snippets.
 ## Uninstall
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/AgriciDaniel/claude-seo/main/uninstall.sh | bash
+curl -fsSL https://raw.githubusercontent.com/AgriciDaniel/arckhe-claude-seo/main/uninstall.sh | bash
 ```
 
 ### MCP Integrations

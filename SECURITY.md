@@ -5,7 +5,7 @@
 If you discover a security vulnerability, please report it responsibly:
 
 1. **Do NOT open a public issue**
-2. Open a [GitHub Security Advisory](https://github.com/AgriciDaniel/claude-seo/security/advisories/new) on this repo
+2. Open a [GitHub Security Advisory](https://github.com/AgriciDaniel/arckhe-claude-seo/security/advisories/new) on this repo
 3. Or contact the maintainer directly
 
 ## Supported Versions

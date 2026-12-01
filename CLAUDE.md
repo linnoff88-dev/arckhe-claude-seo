@@ -11,7 +11,7 @@ schema markup, image optimization, sitemap architecture, and AI search optimizat
 ## Architecture
 
 ```
-claude-seo/
+arckhe-claude-seo/
   CLAUDE.md                          # Project instructions (this file)
   .claude-plugin/plugin.json         # Plugin manifest (v1.3.2)
   seo/                               # Main orchestrator skill

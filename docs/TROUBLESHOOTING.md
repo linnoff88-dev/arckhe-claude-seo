@@ -26,7 +26,7 @@ claude
 
 4. Re-run installer:
 ```bash
-curl -fsSL https://raw.githubusercontent.com/AgriciDaniel/claude-seo/main/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/AgriciDaniel/arckhe-claude-seo/main/install.sh | bash
 ```
 
 ---
@@ -66,7 +66,7 @@ ls ~/.claude/skills/seo/requirements.txt
 
 If missing, download it directly:
 ```bash
-curl -fsSL https://raw.githubusercontent.com/AgriciDaniel/claude-seo/main/requirements.txt \
+curl -fsSL https://raw.githubusercontent.com/AgriciDaniel/arckhe-claude-seo/main/requirements.txt \
   -o ~/.claude/skills/seo/requirements.txt
 ```
 
@@ -130,7 +130,7 @@ head -5 ~/.claude/agents/seo-technical.md
 
 3. Re-install agents:
 ```bash
-cp /path/to/claude-seo/agents/*.md ~/.claude/agents/
+cp /path/to/arckhe-claude-seo/agents/*.md ~/.claude/agents/
 ```
 
 ---
